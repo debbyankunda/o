@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box
+}
+body{
+    background-color: black;
+    font-family:arial,sans-serif;
+    color: rgb(45, 152, 202);
+    font-size: large;
+}
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: beige;
+}
+.nav.links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav.links li a{
+    color: black;
+}
